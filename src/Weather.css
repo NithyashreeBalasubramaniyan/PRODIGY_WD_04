@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: "Roboto", serif;
+    width: 100vw;
+    height: 100vh;
+
+    background-color:#91D9D2;
+    position: relative;
+    
+}
+.box{
+    position: absolute;
+    left:30%;
+    height: 700px;
+    width:500px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    box-sizing: 2px 2px 8px black;
+}
+.search{
+    width: 400px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:darkslategray;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+input{
+    height: 30px;
+    width: 320px;
+    border: none;
+    outline: none;
+    padding: 0px 5px;
+}
+.search .icon-img{
+        width:40px;
+        height: 40px;
+}
+.weather{
+    width: 500px;
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  
+    gap:1rem;
+}
+.img .weather-img{
+
+    width: 200px;
+    height: 200px;
+}
+.degree{
+    font-size: 20px;
+    font-weight: 700;
+}
+sup{
+    font-size: 7px;
+    font-weight: 700;
+}
+.city{
+    font-size: 25px;
+    text-transform: uppercase;
+    color:rgb(25, 108, 108);
+    font-weight: 700;
+    word-spacing: 3px;
+}
+.country{
+    color: darkslategray;
+}
+.cord{
+    width: 250px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+.axis,
+.axis2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.spantag,
+.title{
+    color:darkslategray;
+}
+.latval,
+.longval,
+.span{
+    margin-top: -5px;
+    text-align: center;
+    font-weight: 700;
+}
+.logos{
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.logo{
+    width: 100px;
+    height: 100px;
+}
+.last{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap:8px;
+}
